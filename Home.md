@@ -9,3 +9,5 @@ subprocess.run(['git', 'submodule', 'add',  '--force', '-b', 'v3.0', 'https://gi
 subprocess.run(['cmake', '.']) 
 subprocess.run(['make'])  
 os.chdir("..")
+
+sed -i '1i#include <cstdint>' /home/rbtl2404/dumuxOld/CPB20R3/dune-pybindxi/dune/pybindxi/attr.h
